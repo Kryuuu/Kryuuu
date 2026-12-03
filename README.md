@@ -219,7 +219,7 @@ Selain coding, saya juga aktif dalam dunia editing video seperti **motion graphi
 <div align="center">
 
 <!-- QUOTE_START -->
-“Ideas become valuable when you bring them to life.”
+“Your future is created by what you build today.”
 <!-- QUOTE_END -->
 
 </div>
